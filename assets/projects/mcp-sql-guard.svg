@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="mcp-sql-guard: consultas de un agente de IA permitidas y denegadas según el rol del llamante">
+  <style>
+    .m{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .d{font-family:'Space Grotesk','Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .blink{animation:b 1.1s steps(1) infinite} @keyframes b{50%{opacity:.15}}
+  </style>
+  <defs>
+    <radialGradient id="g1" cx="12%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="95%" cy="100%" r="60%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="#06060a"/>
+  <rect width="1200" height="750" fill="url(#g1)"/>
+  <rect width="1200" height="750" fill="url(#g2)"/>
+
+  <!-- cabecera -->
+  <path d="M40 60V40H60" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+  <text class="m" x="72" y="62" font-size="16" letter-spacing="4" fill="#2dd4bf">MCP <tspan fill="#71717a">//</tspan> <tspan fill="#a1a1aa">SOLO LECTURA · ACCESO POR LLAMANTE</tspan></text>
+  <text class="d" x="68" y="122" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#f4f4f5">mcp-sql-guard</text>
+
+  <!-- ventana -->
+  <rect x="68" y="160" width="1064" height="530" rx="16" fill="#0b0b12" fill-opacity=".94" stroke="#ffffff" stroke-opacity=".10"/>
+  <circle cx="100" cy="192" r="7" fill="#ff5f57"/><circle cx="124" cy="192" r="7" fill="#febc2e"/><circle cx="148" cy="192" r="7" fill="#28c840"/>
+  <text class="m" x="1104" y="198" font-size="15" letter-spacing="2" fill="#52525b" text-anchor="end">token: staff · club_id = 1</text>
+  <line x1="68" y1="222" x2="1132" y2="222" stroke="#ffffff" stroke-opacity=".08"/>
+
+  <g class="m" font-size="21">
+    <!-- 1 -->
+    <text x="100" y="274" fill="#71717a">query <tspan fill="#e4e4e7">SELECT * FROM sessions</tspan></text>
+    <rect x="100" y="290" width="112" height="34" rx="8" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-opacity=".45"/>
+    <text x="156" y="314" text-anchor="middle" font-size="16" letter-spacing="2" fill="#2dd4bf">ALLOW</text>
+    <text x="232" y="314" font-size="18" fill="#a1a1aa">vista filtrada: solo las filas de su club</text>
+
+    <!-- 2 -->
+    <text x="100" y="378" fill="#71717a">query <tspan fill="#e4e4e7">SELECT salary_eur FROM players</tspan></text>
+    <rect x="100" y="394" width="112" height="34" rx="8" fill="#f87171" fill-opacity=".12" stroke="#f87171" stroke-opacity=".45"/>
+    <text x="156" y="418" text-anchor="middle" font-size="16" letter-spacing="2" fill="#f87171">DENY</text>
+    <text x="232" y="418" font-size="18" fill="#a1a1aa">columna oculta para su rol</text>
+
+    <!-- 3 -->
+    <text x="100" y="482" fill="#71717a">query <tspan fill="#e4e4e7">DELETE FROM players</tspan></text>
+    <rect x="100" y="498" width="112" height="34" rx="8" fill="#f87171" fill-opacity=".12" stroke="#f87171" stroke-opacity=".45"/>
+    <text x="156" y="522" text-anchor="middle" font-size="16" letter-spacing="2" fill="#f87171">DENY</text>
+    <text x="232" y="522" font-size="18" fill="#a1a1aa">base adjunta en solo lectura</text>
+
+    <!-- 4 -->
+    <text x="100" y="586" fill="#71717a">query <tspan fill="#e4e4e7">PRAGMA table_info(players)</tspan></text>
+    <rect x="100" y="602" width="112" height="34" rx="8" fill="#f87171" fill-opacity=".12" stroke="#f87171" stroke-opacity=".45"/>
+    <text x="156" y="626" text-anchor="middle" font-size="16" letter-spacing="2" fill="#f87171">DENY</text>
+    <text x="232" y="626" font-size="18" fill="#a1a1aa">el authorizer solo deja SELECT sobre las vistas</text>
+
+    <text x="100" y="672" font-size="16" fill="#8b5cf6">audit.jsonl <tspan fill="#52525b">← una línea por llamada</tspan></text>
+    <rect class="blink" x="1094" y="656" width="12" height="20" fill="#2dd4bf"/>
+  </g>
+</svg>

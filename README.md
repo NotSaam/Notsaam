@@ -4,7 +4,7 @@
   <img src="assets/header.svg" alt="Samuel «Flako» Fuentes · Full-Stack Engineer · IA · Ciberseguridad" width="100%"/>
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&height=28&lines=construyo+plataformas+completas%3A+del+modelo+de+datos+a+la+UI;seguridad+de+serie%3A+SSO%2C+MFA%2C+RBAC%2C+RLS+y+auditor%C3%ADa;IA+aplicada%3A+visi%C3%B3n+por+computador%2C+agentes+y+RAG;9+productos+propios%2C+KAIR0S+ya+en+producci%C3%B3n" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&height=28&lines=construyo+plataformas+completas%3A+del+modelo+de+datos+a+la+UI;seguridad+de+serie%3A+SSO%2C+MFA%2C+RBAC%2C+RLS+y+auditor%C3%ADa;IA+aplicada%3A+visi%C3%B3n+por+computador%2C+agentes+y+RAG;11+proyectos+propios%2C+KAIR0S+ya+en+producci%C3%B3n" alt="Typing SVG"/>
 
 <br/>
 
@@ -170,6 +170,26 @@ Doce juegos (Crash multijugador en tiempo real, Dice, Mines, Plinko, Ruleta…) 
       <p><a href="https://pont0s.vercel.app"><b>→ web</b></a> · <a href="https://github.com/NotSaam/PONT0S"><b>código</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://synerg0s.vercel.app"><img src="assets/projects/synerg0s.png" alt="SYNERG0S"/></a>
+      <h3>🤖 SYNERG0S</h3>
+      <sub><code>app web · agentes de IA</code> &nbsp; 🟢 en vivo</sub>
+      <p><b>Pedirle código a una IA y cruzar los dedos → tres agentes que no paran hasta que las pruebas pasan.</b></p>
+      <p>El Orquestador divide la petición en tareas con criterios de aceptación, Develop escribe los archivos y Testing ejecuta pruebas deterministas y devuelve cada fallo. El equipo es una máquina de estados en Postgres con cerrojo atómico: cierras la pestaña y sigue donde estaba.</p>
+      <p><code>Next.js 16</code> <code>AI SDK</code> <code>Drizzle</code> <code>Supabase</code> <code>Tailwind 4</code></p>
+      <p><a href="https://synerg0s.vercel.app"><b>→ app</b></a> · <a href="https://github.com/NotSaam/SYNERG0S"><b>código</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NotSaam/mcp-sql-guard"><img src="assets/projects/mcp-sql-guard.svg" alt="mcp-sql-guard"/></a>
+      <h3>🔌 mcp-sql-guard</h3>
+      <sub><code>servidor MCP · seguridad de datos</code> &nbsp; 🟢 open source</sub>
+      <p><b>Darle a un agente de IA la base de datos entera → solo lectura, y cada token ve solo sus tablas, filas y columnas.</b></p>
+      <p>La base real se adjunta en solo lectura bajo un esquema de nombre aleatorio, cada rol lee vistas filtradas y un authorizer de SQLite revisa cada operación del plan. Límites por consulta, auditoría JSON de cada llamada y 34 tests de intentos de saltarse el filtro.</p>
+      <p><code>Python 3.12</code> <code>MCP</code> <code>SQLite</code> <code>uv</code> <code>pytest</code></p>
+      <p><a href="https://github.com/NotSaam/mcp-sql-guard"><b>→ código</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
@@ -200,23 +220,6 @@ Doce juegos (Crash multijugador en tiempo real, Dice, Mines, Plinko, Ruleta…) 
     <td width="25%" valign="top"><b>📦 DevOps</b><br/><sub>Docker, CI con bases de datos reales, colas y despliegues reproducibles.</sub></td>
   </tr>
 </table>
-
-<img src="assets/sec-actividad.svg" alt="04 · Actividad" width="100%"/>
-
-<div align="center">
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=NotSaam&locale=es&hide_border=true&background=06060a&ring=2dd4bf&fire=8b5cf6&currStreakLabel=2dd4bf&sideLabels=a1a1aa&currStreakNum=f4f4f5&sideNums=f4f4f5&dates=71717a&stroke=27272a" alt="Racha de contribuciones" width="85%"/>
-  <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NotSaam/Notsaam/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NotSaam/Notsaam/output/snake-light.svg"/>
-    <img src="https://raw.githubusercontent.com/NotSaam/Notsaam/output/snake-dark.svg" alt="La serpiente se come mis contribuciones" width="100%"/>
-  </picture>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=NotSaam&style=flat-square&color=2dd4bf&label=visitas" alt="Visitas"/>
-  &nbsp;
-  <a href="https://github.com/NotSaam?tab=followers"><img src="https://img.shields.io/github/followers/NotSaam?style=flat-square&color=8b5cf6&labelColor=06060a&label=seguidores" alt="Seguidores"/></a>
-</div>
 
 <br/>
 
