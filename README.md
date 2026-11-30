@@ -168,7 +168,7 @@ El **Orquestador** divide la petición en tareas con criterios de aceptación, *
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/NotSaam/kyb0s-showcase"><img src="https://raw.githubusercontent.com/NotSaam/kyb0s-showcase/main/assets/app/fair-dice-1440.png" alt="KYB0S"/></a>
+      <a href="https://github.com/NotSaam/kyb0s-showcase"><img src="https://raw.githubusercontent.com/NotSaam/kyb0s-showcase/main/assets/arte/hero.webp" alt="KYB0S"/></a>
       <h3>🎲 KYB0S</h3>
       <sub><code>casino social · provably fair</code> &nbsp; 🟠 en desarrollo</sub>
       <p><b>«Fíate de la casa» → cada tirada se puede comprobar con matemáticas públicas.</b></p>
