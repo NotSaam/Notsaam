@@ -76,34 +76,30 @@ Proyectos con alcance y equipo, hallazgos puntuados con CVSS 3.1 que **el servid
 
 <br/>
 
-<!-- ─────────────── KYB0S ─────────────── -->
+<!-- ─────────────── SYNERG0S ─────────────── -->
 
-<a href="https://github.com/NotSaam/kyb0s-showcase">
-  <img src="https://raw.githubusercontent.com/NotSaam/kyb0s-showcase/main/assets/arte/hero.webp" alt="KYB0S" width="100%"/>
-</a>
+### 🤖 SYNERG0S &nbsp;·&nbsp; <sub>`app web · agentes de IA` &nbsp; 🟢 en vivo</sub>
 
-### 🎲 KYB0S &nbsp;·&nbsp; <sub>`casino social · provably fair` &nbsp; 🟠 en desarrollo</sub>
-
-**«Fíate de la casa» → cada tirada se puede comprobar con matemáticas públicas.**
-
-Doce juegos (Crash multijugador en tiempo real, Dice, Mines, Plinko, Ruleta…) con fichas que no valen nada. Antes de apostar, el servidor publica el hash SHA-256 de su semilla; el resultado sale de un HMAC público y el verificador lo recalcula paso a paso en tu navegador. Motor con WebSocket de tickets de un solo uso, libro de doble partida, juego responsable con límites y autoexclusión, y arte 3D propio en Blender.
+**Pedirle código a una IA y cruzar los dedos → tres agentes que se reparten la petición y no paran hasta que las pruebas pasan.**
 
 <table>
   <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/NotSaam/kyb0s-showcase/main/assets/app/fair-dice-1440.png" alt="KYB0S · verificador provably fair"/></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/NotSaam/kyb0s-showcase/main/assets/arte/juegos-3d.png" alt="KYB0S · arte 3D de los juegos"/></td>
+    <td width="50%" valign="top"><a href="https://synerg0s.vercel.app"><img src="assets/projects/synerg0s.png" alt="SYNERG0S · petición completada con 2 de 2 tareas aprobadas"/></a></td>
+    <td width="50%" valign="top"><a href="https://synerg0s.vercel.app"><img src="assets/projects/synerg0s-agentes.png" alt="SYNERG0S · Orquestador, Develop y Testing"/></a></td>
   </tr>
 </table>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-06060a?style=flat-square&logo=typescript)
-![Next.js](https://img.shields.io/badge/Next.js-06060a?style=flat-square&logo=nextdotjs)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_17-06060a?style=flat-square&logo=postgresql)
-![Redis](https://img.shields.io/badge/Redis-06060a?style=flat-square&logo=redis)
-![WebSocket](https://img.shields.io/badge/WebSocket-06060a?style=flat-square&logo=socketdotio)
-![Playwright](https://img.shields.io/badge/Playwright-06060a?style=flat-square&logo=playwright)
-![Blender](https://img.shields.io/badge/Blender-06060a?style=flat-square&logo=blender)
+El **Orquestador** divide la petición en tareas con criterios de aceptación, **Develop** escribe los archivos de la web y **Testing** ejecuta las pruebas y le devuelve cada fallo con su detalle. Testing no opina: sus tests son datos que corre un banco de pruebas determinista con un parser de HTML real, más una suite base y la regresión de lo ya aprobado. El equipo es una máquina de estados en Postgres con cerrojo atómico y turnos idempotentes: cierras la pestaña y la ejecución sigue donde estaba. Los mismos tres agentes existen como `.md` para programar el repo con Claude Code.
 
-**[escaparate](https://github.com/NotSaam/kyb0s-showcase)**
+![Next.js](https://img.shields.io/badge/Next.js_16-06060a?style=flat-square&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-06060a?style=flat-square&logo=typescript)
+![AI SDK](https://img.shields.io/badge/AI_SDK-06060a?style=flat-square&logo=vercel)
+![Supabase](https://img.shields.io/badge/Supabase_·_Postgres-06060a?style=flat-square&logo=supabase)
+![Drizzle](https://img.shields.io/badge/Drizzle-06060a?style=flat-square&logo=drizzle)
+![Zod](https://img.shields.io/badge/Zod-06060a?style=flat-square&logo=zod)
+![Tailwind](https://img.shields.io/badge/Tailwind_4-06060a?style=flat-square&logo=tailwindcss)
+
+**[→ synerg0s.vercel.app](https://synerg0s.vercel.app)** &nbsp;·&nbsp; **[código](https://github.com/NotSaam/SYNERG0S)**
 
 <br/>
 
@@ -172,13 +168,13 @@ Doce juegos (Crash multijugador en tiempo real, Dice, Mines, Plinko, Ruleta…) 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://synerg0s.vercel.app"><img src="assets/projects/synerg0s.png" alt="SYNERG0S"/></a>
-      <h3>🤖 SYNERG0S</h3>
-      <sub><code>app web · agentes de IA</code> &nbsp; 🟢 en vivo</sub>
-      <p><b>Pedirle código a una IA y cruzar los dedos → tres agentes que no paran hasta que las pruebas pasan.</b></p>
-      <p>El Orquestador divide la petición en tareas con criterios de aceptación, Develop escribe los archivos y Testing ejecuta pruebas deterministas y devuelve cada fallo. El equipo es una máquina de estados en Postgres con cerrojo atómico: cierras la pestaña y sigue donde estaba.</p>
-      <p><code>Next.js 16</code> <code>AI SDK</code> <code>Drizzle</code> <code>Supabase</code> <code>Tailwind 4</code></p>
-      <p><a href="https://synerg0s.vercel.app"><b>→ app</b></a> · <a href="https://github.com/NotSaam/SYNERG0S"><b>código</b></a></p>
+      <a href="https://github.com/NotSaam/kyb0s-showcase"><img src="https://raw.githubusercontent.com/NotSaam/kyb0s-showcase/main/assets/app/fair-dice-1440.png" alt="KYB0S"/></a>
+      <h3>🎲 KYB0S</h3>
+      <sub><code>casino social · provably fair</code> &nbsp; 🟠 en desarrollo</sub>
+      <p><b>«Fíate de la casa» → cada tirada se puede comprobar con matemáticas públicas.</b></p>
+      <p>Doce juegos (Crash multijugador, Dice, Mines, Plinko, Ruleta…) con fichas que no valen nada. El servidor publica el hash de su semilla antes de apostar y el verificador recalcula el resultado en tu navegador. Libro de doble partida, juego responsable y arte 3D propio en Blender.</p>
+      <p><code>Next.js</code> <code>PostgreSQL 17</code> <code>Redis</code> <code>WebSocket</code> <code>Playwright</code></p>
+      <p><a href="https://github.com/NotSaam/kyb0s-showcase"><b>→ escaparate</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/NotSaam/mcp-sql-guard"><img src="assets/projects/mcp-sql-guard.svg" alt="mcp-sql-guard"/></a>
